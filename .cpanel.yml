@@ -1,0 +1,6 @@
+---
+deployment:
+  tasks:
+    - /bin/cp index.html /home/mixproqu/public_html/
+    - /bin/cp -R assets /home/mixproqu/public_html/
+    - /bin/cp -R documentos /home/mixproqu/public_html/

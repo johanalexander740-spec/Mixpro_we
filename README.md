@@ -14,7 +14,9 @@ El formulario no almacena datos: al enviarlo prepara un mensaje y abre WhatsApp 
 
 ## Publicación en cPanel
 
-Sube el contenido de esta carpeta a una carpeta de prueba en `public_html` y comprueba la página antes de moverla a la raíz. No copies `.env`, `vendor`, `node_modules` ni el `index.php` de Laravel. La rama y el clon de Laravel se conservan aparte.
+La rama `cpanel-static` incluye `.cpanel.yml` para publicar `index.html`, `assets/` y `documentos/` en `/home/mixproqu/public_html/`. El despliegue no elimina archivos existentes como `cgi-bin` o `php.ini`. Mantén el clon Git fuera de `public_html`; no copies `.env`, `vendor`, `node_modules` ni el `index.php` de Laravel.
+
+También se puede subir el contenido de esta carpeta manualmente a una carpeta de prueba dentro de `public_html` y comprobarlo antes de publicarlo en la raíz.
 
 ## Crecimiento futuro
 
