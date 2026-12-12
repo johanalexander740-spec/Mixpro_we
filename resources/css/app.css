@@ -15,9 +15,9 @@
     --surface: #f4f5f6;
     --surface-raised: #fff;
     --shadow-card: 0 2px 6px rgb(11 52 70 / 5%), 0 16px 38px rgb(11 52 70 / 7%);
-    --font-display: Montserrat, Arial, sans-serif;
-    --font-body: "IBM Plex Sans", Arial, sans-serif;
-    --font-mono: "IBM Plex Mono", monospace;
+    --font-display: "Inter", Arial, sans-serif;
+    --font-body: "Inter", Arial, sans-serif;
+    --font-mono: "Inter", Arial, sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -207,26 +207,43 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 .product-card-link:hover { color: var(--teal-700); }
 .empty-catalog { grid-column: 1 / -1; color: var(--ink-muted); }
 
-.featured-section { padding-block: 88px; background: #e8eeeb; }
-.featured-grid { display: grid; grid-template-columns: minmax(0, 1.04fr) minmax(0, .96fr); align-items: center; gap: clamp(38px, 7vw, 92px); }
-.featured-visual { min-width: 0; }
-.featured-image-frame { position: relative; overflow: hidden; background: #dce5e0; }
-.featured-image { width: 100%; aspect-ratio: 820 / 620; object-fit: cover; }
-.featured-image-slot { width: 100%; aspect-ratio: 820 / 620; padding: 24px; background: #dce5e0; color: var(--steel-600); }
-.featured-image-slot > small { color: var(--teal-700); }
-.image-index { position: absolute; bottom: 14px; left: 15px; padding: 8px 10px; background: #fff; color: var(--petrol-900); font: 500 9px var(--font-mono); letter-spacing: .08em; }
-.image-caption { margin: 9px 0 0; color: #697b7d; font-size: 11px; }
-.featured-copy { padding-block: 8px; }
-.featured-code { display: block; margin: 0 0 14px; font-size: 12px; letter-spacing: .12em; }
-.featured-code span { color: #92aaa6; }
-.featured-copy .section-title { max-width: 480px; font-size: clamp(30px, 3vw, 40px); }
-.featured-description { max-width: 450px; margin: 17px 0 25px; color: var(--ink-muted); font-size: 15px; line-height: 1.65; }
-.technical-facts { margin: 0 0 24px; border-top: 1px solid #cbd7d2; }
-.technical-facts > div { display: grid; grid-template-columns: minmax(105px, .7fr) 1.3fr; gap: 16px; padding-block: 14px; border-bottom: 1px solid #cbd7d2; }
-.technical-facts dt { color: var(--ink-muted); font-size: 12px; }
-.technical-facts dd { margin: 0; color: var(--petrol-900); font: 500 12px var(--font-mono); }
-.featured-copy > .btn { min-height: 48px; }
-.detail-link { display: flex; width: fit-content; margin-top: 18px; font-size: 12px; }
+.hpmc-grades-section, .hpmc-technical-section { padding-block: 82px; }
+.hpmc-grades-section { background: #e8eeeb; }
+.hpmc-grades-section .section-intro, .hpmc-technical-section .section-intro { margin-bottom: 30px; }
+.hpmc-grade-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.hpmc-grade-card { display: grid; grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr); min-width: 0; gap: 22px; padding: 20px; border: 1px solid #d5dfda; background: #fff; }
+.hpmc-grade-image { min-height: 250px; padding: 18px; background: #dce5e0; color: var(--steel-600); }
+.hpmc-grade-image > span { font-size: 13px; }
+.hpmc-grade-image > small { color: var(--teal-700); }
+.hpmc-grade-copy { display: flex; min-width: 0; flex-direction: column; align-items: flex-start; }
+.hpmc-grade-copy .product-code { margin: 0 0 10px; font-size: 9px; }
+.hpmc-grade-copy h3 { margin: 0; color: var(--petrol-900); font: 700 20px/1.3 var(--font-display); }
+.hpmc-grade-copy > p:not(.product-code) { margin: 9px 0 13px; color: var(--ink-muted); font-size: 13px; line-height: 1.5; }
+.grade-facts { width: 100%; margin: 0 0 16px; border-top: 1px solid var(--border); }
+.grade-facts > div { display: grid; grid-template-columns: minmax(90px, .7fr) minmax(0, 1.3fr); gap: 8px; padding-block: 8px; border-bottom: 1px solid var(--border); }
+.grade-facts dt { color: var(--ink-muted); font-size: 10px; }
+.grade-facts dd { margin: 0; color: var(--petrol-900); font: 500 10px/1.5 var(--font-mono); }
+.hpmc-grade-copy .btn { min-height: 44px; margin-top: auto; padding-inline: 14px; font-size: 12px; }
+.hpmc-technical-section { background: #fff; }
+.technical-table-wrap, .dose-table-wrap { width: 100%; overflow-x: auto; }
+.technical-table { min-width: 780px; border-collapse: collapse; background: #fff; font-size: 13px; }
+.technical-table caption { padding: 0 0 12px; color: var(--petrol-900); text-align: left; font: 700 14px var(--font-display); }
+.technical-table th, .technical-table td { padding: 12px 14px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+.technical-table thead th { background: #e9efec; color: var(--petrol-900); font-size: 11px; font-weight: 700; }
+.technical-table tbody th { min-width: 175px; color: var(--petrol-900); font-weight: 600; }
+.technical-table tbody td { color: var(--ink-muted); font-family: var(--font-body); }
+.technical-note { color: var(--ink-muted); font-size: 12px; line-height: 1.6; }
+.technical-content-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 30px; }
+.technical-content-card { min-width: 0; padding: 22px; border: 1px solid var(--border); background: var(--surface); }
+.technical-content-card h3 { margin: 0 0 12px; color: var(--petrol-900); font: 700 17px/1.35 var(--font-display); }
+.technical-content-card p { margin: 0 0 10px; color: var(--ink-muted); font-size: 13px; line-height: 1.6; }
+.technical-content-card ul { display: grid; gap: 9px; margin: 0; padding-left: 18px; color: var(--ink-muted); font-size: 13px; line-height: 1.55; }
+.technical-content-card li::marker { color: var(--teal-700); }
+.technical-content-card .technical-note { margin: 10px 0 0; font-size: 11px; }
+.dose-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+.dose-table th, .dose-table td { padding: 9px 8px; border-bottom: 1px solid var(--border); text-align: left; }
+.dose-table th { color: var(--ink-muted); font-weight: 500; }
+.dose-table td { white-space: nowrap; color: var(--petrol-900); font: 500 11px var(--font-mono); }
 
 .applications-section { background: #fff; }
 .applications-section .section-heading { margin-bottom: 31px; }
@@ -290,6 +307,10 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 .site-footer p { margin: 0; font-size: 11px; }
 .site-footer a { color: var(--teal-300); }
 
+.whatsapp-float { position: fixed; right: 22px; bottom: 22px; z-index: 10; display: grid; width: 58px; height: 58px; place-items: center; border-radius: 50%; background: #25d366; box-shadow: 0 5px 18px rgb(0 0 0 / 24%); color: #fff; transition: transform .2s ease, background .2s ease; }
+.whatsapp-float:hover { transform: translateY(-3px); background: #1ebe5a; color: #fff; }
+.whatsapp-float svg { width: 29px; height: 29px; }
+
 .page-heading { padding-block: 72px 40px; }
 .page-heading .section-intro { margin-bottom: 0; }
 .page-content { padding-bottom: 88px; }
@@ -297,6 +318,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 .product-detail-image { width: 100%; max-height: 420px; border-radius: 12px; background: #fff; object-fit: contain; }
 .product-detail-copy { color: var(--ink-muted); font-size: 17px; line-height: 1.65; }
 .product-detail-copy h2 { color: var(--ink); font: 700 22px var(--font-display); }
+.product-sheet-links { display: flex; flex-wrap: wrap; gap: 10px; margin-block: 14px; }
+.product-sheet-links .btn { min-height: 46px; padding-inline: 14px; font-size: 12px; }
 .spec-table-wrap { min-width: 0; overflow-x: auto; }
 .spec-table, .technical-table { width: 100%; border-collapse: collapse; }
 .spec-table caption { padding-bottom: 12px; text-align: left; font: 700 18px var(--font-display); }
@@ -323,6 +346,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
     .data-point strong { font-size: 10px; }
     .data-point div > span { font-size: 11px; }
     .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .hpmc-grade-card { grid-template-columns: 1fr; }
+    .hpmc-grade-image { min-height: 220px; }
     .featured-grid, .experience-grid { gap: 40px; }
     .contact-layout { gap: 38px; }
 }
@@ -383,10 +408,10 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
     .section-title { font-size: clamp(30px, 5.2vw, 38px); }
     .section-intro { font-size: 14px; }
     .product-card { min-height: 290px; }
-    .featured-section, .experience-section { padding-block: 64px; }
-    .featured-grid, .experience-grid { grid-template-columns: 1fr; gap: 32px; }
-    .featured-image { aspect-ratio: 1.25; }
-    .featured-copy .section-title { max-width: 570px; }
+    .hpmc-grades-section, .hpmc-technical-section, .experience-section { padding-block: 64px; }
+    .hpmc-grade-grid, .technical-content-grid { grid-template-columns: 1fr; }
+    .hpmc-grade-card { grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); }
+    .experience-grid { grid-template-columns: 1fr; }
     .application-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .application-card { min-height: 128px; grid-template-columns: 27px minmax(0, 1fr) 15px; gap: 8px; padding: 18px 14px; }
     .experience-visual { width: min(100%, 600px); }
@@ -422,6 +447,9 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
     .product-card > p { min-height: 0; }
     .application-grid { grid-template-columns: 1fr; }
     .application-card { min-height: 105px; grid-template-columns: 30px minmax(0, 1fr) 18px; padding: 17px 15px; }
+    .hpmc-grade-card { grid-template-columns: 1fr; gap: 16px; padding: 16px; }
+    .hpmc-grade-image { min-height: 200px; }
+    .hpmc-grade-copy h3 { font-size: 18px; }
     .experience-image-slot { min-height: 280px; }
     .quote-form { grid-template-columns: 1fr; gap: 13px; padding: 19px; }
     .field--wide, .form-actions, .form-feedback { grid-column: auto; }
@@ -430,6 +458,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
     .footer-inner { justify-content: center; padding-block: 20px; text-align: center; }
     .footer-inner p { line-height: 1.5; }
     .product-detail { grid-template-columns: 1fr; gap: 26px; padding-block: 38px 62px; }
+    .whatsapp-float { right: 15px; bottom: 15px; width: 54px; height: 54px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

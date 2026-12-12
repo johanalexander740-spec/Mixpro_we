@@ -19,7 +19,18 @@
                     <h2>Aplicaciones recomendadas</h2>
                     <p>{{ implode(' · ', $product->applications) }}</p>
                 @endif
-                @if ($product->technical_sheet_path)
+                @if ($product->code === 'MIXCEL')
+                    <h2>Grados HPMC disponibles</h2>
+                    <div class="product-sheet-links">
+                        <a class="btn btn--dark" href="{{ asset('documentos/fichas-tecnicas/Ficha_Tecnica_MIXPRO_HPMC_200.docx') }}" download>
+                            MIXPRO HPMC 200A · 200.000 cP <span aria-hidden="true">↓</span>
+                        </a>
+                        <a class="btn btn--dark" href="{{ asset('documentos/fichas-tecnicas/Ficha_Tecnica_MIXPRO_HPMC_150.docx') }}" download>
+                            MIXPRO HPMC 150B · 150.000–200.000 cP <span aria-hidden="true">↓</span>
+                        </a>
+                    </div>
+                    <p><a href="{{ route('home') }}#fichas-tecnicas">Ver especificaciones técnicas completas y dosis recomendadas</a></p>
+                @elseif ($product->technical_sheet_path)
                     <p><a class="btn" href="{{ asset('storage/'.$product->technical_sheet_path) }}" target="_blank" rel="noopener">Descargar ficha técnica</a></p>
                 @else
                     <p class="pending-note">Ficha técnica descargable: pendiente de publicación.</p>
@@ -36,7 +47,9 @@
     <section class="wrap page-content">
         <p class="section-label">Ficha técnica</p>
         <h2 class="section-title">Especificaciones</h2>
-        @if ($product->specifications)
+        @if ($product->code === 'MIXCEL')
+            <p class="pending-note">Las especificaciones completas de cada grado están disponibles en las fichas descargables y en la <a href="{{ route('home') }}#fichas-tecnicas">comparación técnica HPMC</a>.</p>
+        @elseif ($product->specifications)
             <div class="spec-table-wrap">
                 <table class="technical-table">
                     <tbody>

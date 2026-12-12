@@ -37,7 +37,24 @@ class PublicSiteTest extends TestCase
         $this->get('/productos/mixcel-hpmc')
             ->assertOk()
             ->assertSee('Éteres de celulosa HPMC')
-            ->assertSee('Viscosidad (sol. 2 %, 20 °C)');
+            ->assertSee('MIXPRO HPMC 200A')
+            ->assertSee('Ficha_Tecnica_MIXPRO_HPMC_150.docx');
+    }
+
+    public function test_homepage_publishes_both_hpmc_sheets_and_verified_product_data(): void
+    {
+        $this->get('/')
+            ->assertOk()
+            ->assertSee('MIXPRO HPMC 200A')
+            ->assertSee('MIXPRO HPMC 150B')
+            ->assertSee('150.000–200.000 cP')
+            ->assertSee('70–90 °C (valor típico)')
+            ->assertSee('https://wa.me/573108930867')
+            ->assertSee('Ficha_Tecnica_MIXPRO_HPMC_200.docx')
+            ->assertSee('Ficha_Tecnica_MIXPRO_HPMC_150.docx');
+
+        $this->assertFileExists(public_path('documentos/fichas-tecnicas/Ficha_Tecnica_MIXPRO_HPMC_200.docx'));
+        $this->assertFileExists(public_path('documentos/fichas-tecnicas/Ficha_Tecnica_MIXPRO_HPMC_150.docx'));
     }
 
     public function test_uploaded_product_photos_appear_in_homepage_image_slots(): void

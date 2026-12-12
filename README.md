@@ -32,7 +32,7 @@ php artisan test
 php artisan serve
 ```
 
-Abre `http://127.0.0.1:8000`. Los datos iniciales de MIXCEL, MIXPOL, MIXKAOL y MIXADD se cargan con `DatabaseSeeder`. Los valores técnicos que no aparecían en el HTML original se conservan señalados como pendientes, no se inventan.
+Abre `http://127.0.0.1:8000`. Los datos iniciales de MIXCEL, MIXPOL, MIXKAOL y MIXADD se cargan con `DatabaseSeeder`. Las especificaciones de MIXPRO HPMC 200A y 150B se publican desde sus fichas técnicas; otros valores aún no confirmados se conservan señalados como pendientes.
 
 ## Administrador
 
@@ -52,8 +52,9 @@ El asistente solicita nombre, correo y contraseña. Luego inicia sesión en `/ad
 - Estilos responsive: `resources/css/app.css`.
 - Animaciones progresivas: `resources/js/app.js`.
 - Logo fijo: `public/images/mixpro-logo.png`.
-- Fotografías de producto: súbelas desde **Contenido → Productos → Imagen del producto** en Filament; las tarjetas y la ficha destacada mostrarán la imagen real. Las áreas de portada, MIXCEL y experiencia de planta quedan reservadas hasta contar con fotografías reales; sus vistas están en `resources/views/home.blade.php`. No se usan ilustraciones de producto inventadas.
-- Paleta visual y responsive: variables al inicio de `resources/css/app.css`; las fuentes Montserrat e IBM Plex se cargan desde `resources/views/layouts/app.blade.php`.
+- Fotografías de producto: súbelas desde **Contenido → Productos → Imagen del producto** en Filament; aparecerán en las tarjetas del catálogo y en la ficha de producto. Las áreas de portada, los dos grados HPMC y experiencia de planta quedan reservadas hasta contar con fotografías reales; sus vistas están en `resources/views/home.blade.php`. No se usan ilustraciones de producto inventadas.
+- Fichas y contenido técnico HPMC: edición de la comparación y recomendaciones en `resources/views/home.blade.php`; documentos descargables en `public/documentos/fichas-tecnicas/`.
+- Paleta visual y responsive: variables al inicio de `resources/css/app.css`; Inter se carga desde `resources/views/layouts/app.blade.php`.
 - Datos de aplicaciones: `config/mixpro.php`.
 
 La referencia original, sin alterar, está en `referencia/index.html`.

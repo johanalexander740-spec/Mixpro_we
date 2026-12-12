@@ -1,6 +1,8 @@
 <?php
 
 return [
+    'whatsapp_phone' => '573108930867',
+    'whatsapp_message' => 'Hola MIXPRO, quiero información sobre sus productos.',
     'applications' => [
         [
             'slug' => 'pegantes-ceramicos',

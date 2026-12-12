@@ -10,6 +10,7 @@
             </summary>
             <nav class="site-nav" aria-label="Navegación principal">
                 <a href="{{ route('products.index') }}">Productos</a>
+                <a href="{{ route('home') }}#fichas-tecnicas">Fichas técnicas</a>
                 <a href="{{ route('applications.index') }}">Aplicaciones</a>
                 <a href="{{ route('home') }}#soporte">Soporte técnico</a>
                 <a class="btn btn--dark" href="{{ route('home') }}#contacto">Solicitar cotización</a>
