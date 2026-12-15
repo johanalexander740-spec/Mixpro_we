@@ -9,6 +9,10 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
     <link rel="stylesheet" href="assets/css/app.css">
     <script src="assets/js/site.js" defer></script>
 </head>
@@ -18,7 +22,7 @@
     <header class="site-header">
         <div class="wrap nav-inner">
             <a class="brand-link" href="#inicio" aria-label="MIXPRO inicio">
-                <img class="brand-logo" src="assets/images/mixpro-logo.png" alt="MIXPRO — Soluciones químicas y aditivos">
+                <img class="brand-logo" src="assets/images/mixpro-logo.png" alt="MIXPRO — Soluciones químicas y aditivos" width="464" height="147">
             </a>
             <details class="site-navigation" data-mobile-navigation open>
                 <summary>
@@ -50,10 +54,10 @@
                     <p class="hero-note"><span class="hero-note-dot" aria-hidden="true"></span> Soporte técnico de quien sí fabrica</p>
                 </div>
                 <div class="hero-visual">
-                    <div class="visual-slot hero-image-slot" role="img" aria-label="Espacio reservado para una fotografía real de materias primas o planta">
-                        <span>Fotografía de materias primas o planta</span>
-                        <small>ESPACIO RESERVADO PARA IMAGEN REAL</small>
-                    </div>
+                    <figure class="hero-photo">
+                        <img class="hero-image-slot" src="assets/images/marca/Portada.jpg" alt="Fotografía ilustrativa de un ensayo en laboratorio" width="612" height="408" fetchpriority="high">
+                        <figcaption class="hero-image-caption">Imagen ilustrativa de laboratorio</figcaption>
+                    </figure>
                 </div>
             </div>
             <div class="hero-index" aria-hidden="true">MIXPRO <span>·</span> MEDELLÍN, COLOMBIA</div>
@@ -75,49 +79,78 @@
                         <p class="section-label">01 / Portafolio</p>
                         <h2 class="section-title">Cuatro líneas. Una mezcla que rinde.</h2>
                     </div>
-                    <a class="text-link" href="#contacto">Explorar catálogo <span aria-hidden="true">↗</span></a>
+                    <a class="text-link" href="#fichas-tecnicas">Explorar fichas técnicas <span aria-hidden="true">↗</span></a>
                 </div>
                 <p class="section-intro">Aditivos para fabricantes de pegantes, morteros, estucos y pinturas.</p>
+                <p class="interaction-guide" id="product-interaction-help">Selecciona una tarjeta para desplegar la información del producto. En MIXCEL puedes revisar los grados y sus fichas. El enlace de WhatsApp abre en otra pestaña un mensaje preparado; no se envía hasta que pulses Enviar.</p>
                 <div class="product-grid">
                     <article class="product-card" data-reveal>
-                        <div class="visual-slot product-card-image-slot" role="img" aria-label="Espacio reservado para una fotografía real de éteres de celulosa">
-                            <span>Fotografía del producto</span><small>ESPACIO RESERVADO</small>
-                        </div>
-                        <div class="product-card-top"><span class="product-dot" aria-hidden="true"></span><span class="product-code">MIXCEL</span></div>
-                        <h3>Éteres de celulosa HPMC</h3>
-                        <p>Retención de agua, trabajabilidad y tiempo abierto en dos grados de alta viscosidad.</p>
-                        <div class="product-uses"><span>APLICACIÓN</span><strong>Pegantes cerámicos, morteros, estucos y revoques.</strong></div>
-                        <a class="product-card-link" href="#fichas-tecnicas">Ver fichas técnicas <span aria-hidden="true">↗</span></a>
+                        <details class="product-details" aria-describedby="product-interaction-help">
+                            <summary class="product-summary">
+                                <img class="product-card-image" src="assets/images/productos/mixcel-hpmc.webp" alt="Ilustración técnica de éteres de celulosa HPMC" width="320" height="200" loading="lazy">
+                                <span class="product-card-top"><span class="product-dot" aria-hidden="true"></span><span class="product-code">MIXCEL</span></span>
+                                <span class="product-name">Éteres de celulosa HPMC</span>
+                                <span class="product-teaser">Retención de agua, trabajabilidad y tiempo abierto en dos grados de alta viscosidad.</span>
+                                <span class="product-uses"><span>APLICACIÓN</span><strong>Pegantes cerámicos, morteros, estucos y revoques.</strong></span>
+                                <span class="product-open-label">Ver información del producto <span aria-hidden="true">＋</span></span>
+                            </summary>
+                            <div class="product-detail-panel">
+                                <p>Las fichas técnicas disponibles corresponden a estos dos grados HPMC:</p>
+                                <div class="product-grade-options">
+                                    <div><strong>MIXPRO HPMC 200A</strong><span>Viscosidad nominal: 200.000 cP. Presentación documentada: saco de 25 kg.</span><a class="product-card-link" href="https://wa.me/573108930867?text=Hola%20estoy%20interesado%20en%20MIXPRO%20HPMC%20200A" target="_blank" rel="noopener noreferrer" data-whatsapp-product="MIXPRO HPMC 200A">Consultar por WhatsApp <span aria-hidden="true">↗</span></a></div>
+                                    <div><strong>MIXPRO HPMC 150B</strong><span>Rango de viscosidad: 150.000–200.000 cP. Presentación documentada: saco de 25 kg.</span><a class="product-card-link" href="https://wa.me/573108930867?text=Hola%20estoy%20interesado%20en%20MIXPRO%20HPMC%20150B" target="_blank" rel="noopener noreferrer" data-whatsapp-product="MIXPRO HPMC 150B">Consultar por WhatsApp <span aria-hidden="true">↗</span></a></div>
+                                </div>
+                                <a class="product-card-link" href="#fichas-tecnicas">Revisar fichas y especificaciones <span aria-hidden="true">↗</span></a>
+                            </div>
+                        </details>
                     </article>
                     <article class="product-card" data-reveal>
-                        <div class="visual-slot product-card-image-slot" role="img" aria-label="Espacio reservado para una fotografía real de polvos redispersables">
-                            <span>Fotografía del producto</span><small>ESPACIO RESERVADO</small>
-                        </div>
-                        <div class="product-card-top"><span class="product-dot" aria-hidden="true"></span><span class="product-code">MIXPOL</span></div>
-                        <h3>Polvos redispersables</h3>
-                        <p>Polímero en polvo que aporta adherencia, flexibilidad y resistencia al agua a la mezcla seca.</p>
-                        <div class="product-uses"><span>APLICACIÓN</span><strong>Pegantes C2, impermeabilizantes y autonivelantes.</strong></div>
-                        <a class="product-card-link" href="#contacto" data-product-interest="MIXPOL">Solicitar información <span aria-hidden="true">↗</span></a>
+                        <details class="product-details" aria-describedby="product-interaction-help">
+                            <summary class="product-summary">
+                                <img class="product-card-image" src="assets/images/productos/mixpol-redispersables.webp" alt="Ilustración técnica de polvos redispersables" width="320" height="200" loading="lazy">
+                                <span class="product-card-top"><span class="product-dot" aria-hidden="true"></span><span class="product-code">MIXPOL</span></span>
+                                <span class="product-name">Polvos redispersables</span>
+                                <span class="product-teaser">Polímero en polvo para mezclas secas.</span>
+                                <span class="product-uses"><span>APLICACIÓN</span><strong>Pegantes C2, impermeabilizantes y autonivelantes.</strong></span>
+                                <span class="product-open-label">Ver información del producto <span aria-hidden="true">＋</span></span>
+                            </summary>
+                            <div class="product-detail-panel">
+                                <p>La información técnica, grados, presentación y disponibilidad de MIXPOL deben confirmarse con el equipo Mixpro; no se publica aquí una ficha ni valores no verificados.</p>
+                                <a class="product-card-link" href="https://wa.me/573108930867?text=Hola%20estoy%20interesado%20en%20MIXPOL%20(polvos%20redispersables)" target="_blank" rel="noopener noreferrer" data-whatsapp-product="MIXPOL">Consultar MIXPOL por WhatsApp <span aria-hidden="true">↗</span></a>
+                            </div>
+                        </details>
                     </article>
                     <article class="product-card" data-reveal>
-                        <div class="visual-slot product-card-image-slot" role="img" aria-label="Espacio reservado para una fotografía real de caolín calcinado">
-                            <span>Fotografía del producto</span><small>ESPACIO RESERVADO</small>
-                        </div>
-                        <div class="product-card-top"><span class="product-dot" aria-hidden="true"></span><span class="product-code">MIXKAOL</span></div>
-                        <h3>Caolín calcinado</h3>
-                        <p>Mineral de alta blancura y finura que mejora opacidad, cubrimiento y resistencia.</p>
-                        <div class="product-uses"><span>APLICACIÓN</span><strong>Pinturas, estucos y morteros de alto desempeño.</strong></div>
-                        <a class="product-card-link" href="#contacto" data-product-interest="MIXKAOL">Solicitar información <span aria-hidden="true">↗</span></a>
+                        <details class="product-details" aria-describedby="product-interaction-help">
+                            <summary class="product-summary">
+                                <img class="product-card-image" src="assets/images/productos/mixkaol-caolin-calcinado.webp" alt="Ilustración técnica de caolín calcinado" width="320" height="200" loading="lazy">
+                                <span class="product-card-top"><span class="product-dot" aria-hidden="true"></span><span class="product-code">MIXKAOL</span></span>
+                                <span class="product-name">Caolín calcinado</span>
+                                <span class="product-teaser">Mineral para formulaciones de pinturas, estucos y morteros.</span>
+                                <span class="product-uses"><span>APLICACIÓN</span><strong>Pinturas, estucos y morteros de alto desempeño.</strong></span>
+                                <span class="product-open-label">Ver información del producto <span aria-hidden="true">＋</span></span>
+                            </summary>
+                            <div class="product-detail-panel">
+                                <p>La ficha técnica, especificaciones, presentación y disponibilidad de MIXKAOL deben confirmarse con el equipo Mixpro; no se publican aquí valores no verificados.</p>
+                                <a class="product-card-link" href="https://wa.me/573108930867?text=Hola%20estoy%20interesado%20en%20MIXKAOL%20(caol%C3%ADn%20calcinado)" target="_blank" rel="noopener noreferrer" data-whatsapp-product="MIXKAOL">Consultar MIXKAOL por WhatsApp <span aria-hidden="true">↗</span></a>
+                            </div>
+                        </details>
                     </article>
                     <article class="product-card" data-reveal>
-                        <div class="visual-slot product-card-image-slot" role="img" aria-label="Espacio reservado para una fotografía real de aditivos especiales">
-                            <span>Fotografía del producto</span><small>ESPACIO RESERVADO</small>
-                        </div>
-                        <div class="product-card-top"><span class="product-dot" aria-hidden="true"></span><span class="product-code">MIXADD</span></div>
-                        <h3>Aditivos especiales</h3>
-                        <p>Complementos para el ajuste fino de tu fórmula.</p>
-                        <div class="product-uses"><span>APLICACIÓN</span><strong>Formulaciones a la medida.</strong></div>
-                        <a class="product-card-link" href="#contacto" data-product-interest="MIXADD">Solicitar información <span aria-hidden="true">↗</span></a>
+                        <details class="product-details" aria-describedby="product-interaction-help">
+                            <summary class="product-summary">
+                                <img class="product-card-image" src="assets/images/productos/mixadd-aditivos-especiales.webp" alt="Ilustración técnica de aditivos especiales" width="320" height="200" loading="lazy">
+                                <span class="product-card-top"><span class="product-dot" aria-hidden="true"></span><span class="product-code">MIXADD</span></span>
+                                <span class="product-name">Aditivos especiales</span>
+                                <span class="product-teaser">Complementos para el ajuste fino de fórmulas.</span>
+                                <span class="product-uses"><span>APLICACIÓN</span><strong>Formulaciones a la medida.</strong></span>
+                                <span class="product-open-label">Ver información del producto <span aria-hidden="true">＋</span></span>
+                            </summary>
+                            <div class="product-detail-panel">
+                                <p>Las referencias, usos, especificaciones, presentación y disponibilidad de MIXADD se confirman según cada necesidad. Consulta al equipo Mixpro antes de formular.</p>
+                                <a class="product-card-link" href="https://wa.me/573108930867?text=Hola%20estoy%20interesado%20en%20MIXADD%20(aditivos%20especiales)" target="_blank" rel="noopener noreferrer" data-whatsapp-product="MIXADD">Consultar MIXADD por WhatsApp <span aria-hidden="true">↗</span></a>
+                            </div>
+                        </details>
                     </article>
                 </div>
                 <p class="technical-note">Las especificaciones de MIXPOL, MIXKAOL y MIXADD están pendientes de confirmación. Consulta disponibilidad y ficha técnica con nuestro equipo.</p>
@@ -129,13 +162,11 @@
                 <div class="section-heading">
                     <p class="section-label">02 / Éteres de celulosa</p>
                     <h2 class="section-title" id="hpmc-grades-title">HPMC para morteros secos de base cemento</h2>
-                    <p class="section-intro">Dos grados de alta viscosidad para mejorar retención de agua, espesamiento, trabajabilidad y tiempo abierto. Cada despacho incluye certificado de análisis del lote.</p>
+                    <p class="section-intro">Dos grados de alta viscosidad para mejorar retención de agua, espesamiento, trabajabilidad y tiempo abierto. Consulta la disponibilidad y los documentos de calidad aplicables para cada lote.</p>
                 </div>
                 <div class="hpmc-grade-grid">
                     <article class="hpmc-grade-card">
-                        <div class="visual-slot hpmc-grade-image" role="img" aria-label="Espacio reservado para fotografía del producto MIXPRO HPMC 200A">
-                            <span>Fotografía del producto MIXPRO HPMC 200A</span><small>ESPACIO RESERVADO PARA IMAGEN REAL</small>
-                        </div>
+                        <img class="hpmc-grade-image" src="assets/images/productos/mixcel-hpmc.webp" alt="Ilustración técnica de MIXPRO HPMC 200A" width="480" height="320" loading="lazy">
                         <div class="hpmc-grade-copy">
                             <p class="product-code">FT-MX-HPMC-200A · REV. 00</p>
                             <h3>MIXPRO HPMC 200A</h3>
@@ -146,12 +177,11 @@
                                 <div><dt>Presentación</dt><dd>Saco de 25 kg</dd></div>
                             </dl>
                             <a class="btn btn--dark" href="documentos/fichas-tecnicas/Ficha_Tecnica_MIXPRO_HPMC_200.docx" download>Descargar ficha técnica <span aria-hidden="true">↓</span></a>
+                            <a class="product-card-link" href="https://wa.me/573108930867?text=Hola%2C%20Mixpro.%20Quiero%20cotizar%20MIXPRO%20HPMC%20200A%20%28saco%20de%2025%20kg%29.%20%C2%BFMe%20confirman%20precio%20y%20disponibilidad%3F" target="_blank" rel="noopener noreferrer" data-whatsapp-product="MIXPRO HPMC 200A" data-whatsapp-grade="200A" data-whatsapp-presentation="saco de 25 kg">Cotizar por WhatsApp <span aria-hidden="true">↗</span></a>
                         </div>
                     </article>
                     <article class="hpmc-grade-card">
-                        <div class="visual-slot hpmc-grade-image" role="img" aria-label="Espacio reservado para fotografía del producto MIXPRO HPMC 150B">
-                            <span>Fotografía del producto MIXPRO HPMC 150B</span><small>ESPACIO RESERVADO PARA IMAGEN REAL</small>
-                        </div>
+                        <img class="hpmc-grade-image" src="assets/images/productos/mixcel-hpmc.webp" alt="Ilustración técnica de MIXPRO HPMC 150B" width="480" height="320" loading="lazy">
                         <div class="hpmc-grade-copy">
                             <p class="product-code">FT-MX-HPMC-150B · REV. 00</p>
                             <h3>MIXPRO HPMC 150B</h3>
@@ -162,6 +192,7 @@
                                 <div><dt>Presentación</dt><dd>Saco de 25 kg</dd></div>
                             </dl>
                             <a class="btn btn--dark" href="documentos/fichas-tecnicas/Ficha_Tecnica_MIXPRO_HPMC_150.docx" download>Descargar ficha técnica <span aria-hidden="true">↓</span></a>
+                            <a class="product-card-link" href="https://wa.me/573108930867?text=Hola%2C%20Mixpro.%20Quiero%20cotizar%20MIXPRO%20HPMC%20150B%20%28saco%20de%2025%20kg%29.%20%C2%BFMe%20confirman%20precio%20y%20disponibilidad%3F" target="_blank" rel="noopener noreferrer" data-whatsapp-product="MIXPRO HPMC 150B" data-whatsapp-grade="150B" data-whatsapp-presentation="saco de 25 kg">Cotizar por WhatsApp <span aria-hidden="true">↗</span></a>
                         </div>
                     </article>
                 </div>
@@ -175,7 +206,8 @@
                     <h2 class="section-title" id="hpmc-specs-title">Especificaciones verificables por lote</h2>
                     <p class="section-intro">Valores y métodos según las fichas técnicas MIXPRO HPMC 200A y 150B. La temperatura de gelificación del 150B se declara como valor típico, no como especificación.</p>
                 </div>
-                <div class="technical-table-wrap">
+                <p class="technical-note">En pantallas pequeñas, puedes desplazar las tablas horizontalmente para consultar todas las columnas.</p>
+                <div class="technical-table-wrap" role="region" aria-label="Tabla de especificaciones HPMC desplazable horizontalmente" tabindex="0">
                     <table class="technical-table">
                         <caption>HPMC grado construcción · solución acuosa al 2 %, 20 °C cuando aplica</caption>
                         <thead><tr><th scope="col">Propiedad</th><th scope="col">MIXPRO HPMC 200A</th><th scope="col">MIXPRO HPMC 150B</th><th scope="col">Condición / método</th></tr></thead>
@@ -208,7 +240,7 @@
                     </article>
                     <article class="technical-content-card">
                         <h3>Aplicaciones y dosis orientativas</h3>
-                        <div class="dose-table-wrap"><table class="dose-table"><tbody>
+                        <div class="dose-table-wrap" role="region" aria-label="Tabla de dosis orientativas desplazable horizontalmente" tabindex="0"><table class="dose-table"><tbody>
                             <tr><th scope="row">Adhesivos cerámicos y para porcelanato</th><td>0,20–0,40 %</td></tr>
                             <tr><th scope="row">Estucos, masillas y skim coat</th><td>0,30–0,60 %</td></tr>
                             <tr><th scope="row">Pañetes y revoques</th><td>0,10–0,25 %</td></tr>
@@ -242,7 +274,7 @@
                     </article>
                     <article class="technical-content-card">
                         <h3>Control de calidad</h3>
-                        <p>Cada despacho se entrega con certificado de análisis MIXPRO del lote, con resultados de apariencia, viscosidad, pH y humedad medidos con los métodos indicados en la ficha.</p>
+                        <p>Confirma con nuestro equipo qué documentos de calidad están disponibles para el lote cotizado y el alcance de su certificación.</p>
                         <p class="technical-note">1 mPa·s = 1 cP. La viscosidad depende de la concentración, temperatura y equipo; compare productos solo cuando se midan con el mismo método. La información se basa en ensayos y experiencia práctica; el usuario debe verificar la idoneidad en sus propias formulaciones y condiciones de obra. Verifique que dispone de la versión vigente de la ficha.</p>
                     </article>
                 </div>
@@ -255,24 +287,25 @@
                     <div><p class="section-label">04 / Aplicaciones</p><h2 class="section-title">¿Qué estás fabricando?</h2></div>
                     <a class="text-link" href="#contacto">Solicitar asesoría <span aria-hidden="true">↗</span></a>
                 </div>
+                <p class="interaction-guide" id="application-interaction-help">Selecciona una aplicación para ir al contacto y elegirla como tema de consulta.</p>
                 <div class="application-grid">
-                    <a class="application-card" href="#contacto" data-reveal data-product-interest="MIXCEL">
-                        <span class="application-index">01</span><span class="application-content"><h3>Pegantes cerámicos y porcelánicos</h3><p>Tiempo abierto, resistencia al deslizamiento y adherencia.</p></span><span class="application-arrow" aria-hidden="true">↗</span>
+                    <a class="application-card" href="#contacto" aria-describedby="application-interaction-help" data-reveal data-product-interest="MIXCEL">
+                        <span class="application-frame"><img src="assets/images/aplicaciones/pegantes.webp" alt="Aplicación de pegante cerámico" width="480" height="320" loading="lazy"></span><span class="application-index">01</span><span class="application-content"><h3>Pegantes cerámicos y porcelánicos</h3><p>Tiempo abierto, resistencia al deslizamiento y adherencia.</p></span><span class="application-arrow" aria-hidden="true">↗</span>
                     </a>
-                    <a class="application-card" href="#contacto" data-reveal data-product-interest="MIXCEL">
-                        <span class="application-index">02</span><span class="application-content"><h3>Morteros secos listos para usar</h3><p>Trabajabilidad y retención de agua en pega y pañete.</p></span><span class="application-arrow" aria-hidden="true">↗</span>
+                    <a class="application-card" href="#contacto" aria-describedby="application-interaction-help" data-reveal data-product-interest="MIXCEL">
+                        <span class="application-frame"><img src="assets/images/aplicaciones/morteros.webp" alt="Preparación de mortero en construcción" width="480" height="320" loading="lazy"></span><span class="application-index">02</span><span class="application-content"><h3>Morteros secos listos para usar</h3><p>Trabajabilidad y retención de agua en pega y pañete.</p></span><span class="application-arrow" aria-hidden="true">↗</span>
                     </a>
-                    <a class="application-card" href="#contacto" data-reveal data-product-interest="MIXCEL">
-                        <span class="application-index">03</span><span class="application-content"><h3>Estucos y revoques</h3><p>Mejor manejo con llana y menos fisuras al secar.</p></span><span class="application-arrow" aria-hidden="true">↗</span>
+                    <a class="application-card" href="#contacto" aria-describedby="application-interaction-help" data-reveal data-product-interest="MIXCEL">
+                        <span class="application-frame"><img src="assets/images/aplicaciones/estucos-revoques.webp" alt="Acabado de estuco o revoque en una pared" width="480" height="320" loading="lazy"></span><span class="application-index">03</span><span class="application-content"><h3>Estucos y revoques</h3><p>Mejor manejo con llana y menos fisuras al secar.</p></span><span class="application-arrow" aria-hidden="true">↗</span>
                     </a>
-                    <a class="application-card" href="#contacto" data-reveal data-product-interest="MIXPOL">
-                        <span class="application-index">04</span><span class="application-content"><h3>Impermeabilizantes cementosos</h3><p>Flexibilidad y adherencia con polvo redispersable.</p></span><span class="application-arrow" aria-hidden="true">↗</span>
+                    <a class="application-card" href="#contacto" aria-describedby="application-interaction-help" data-reveal data-product-interest="MIXPOL">
+                        <span class="application-frame application-frame--illustration"><img src="assets/images/aplicaciones/impermeabilizacion-ilustracion.webp" alt="" width="480" height="320" loading="lazy"><span class="application-caption">Ilustración de aplicación</span></span><span class="application-index">04</span><span class="application-content"><h3>Impermeabilizantes cementosos</h3><p>Flexibilidad y adherencia con polvo redispersable.</p></span><span class="application-arrow" aria-hidden="true">↗</span>
                     </a>
-                    <a class="application-card" href="#contacto" data-reveal data-product-interest="MIXCEL">
-                        <span class="application-index">05</span><span class="application-content"><h3>Boquillas y lechadas</h3><p>Cohesión y acabado uniforme.</p></span><span class="application-arrow" aria-hidden="true">↗</span>
+                    <a class="application-card" href="#contacto" aria-describedby="application-interaction-help" data-reveal data-product-interest="MIXCEL">
+                        <span class="application-frame"><img src="assets/images/aplicaciones/boquillas-lechadas.webp" alt="Juntas terminadas en un recubrimiento cerámico" width="480" height="320" loading="lazy"></span><span class="application-index">05</span><span class="application-content"><h3>Boquillas y lechadas</h3><p>Cohesión y acabado uniforme.</p></span><span class="application-arrow" aria-hidden="true">↗</span>
                     </a>
-                    <a class="application-card" href="#contacto" data-reveal data-product-interest="MIXKAOL">
-                        <span class="application-index">06</span><span class="application-content"><h3>Pinturas</h3><p>Cubrimiento y blancura con caolín calcinado.</p></span><span class="application-arrow" aria-hidden="true">↗</span>
+                    <a class="application-card" href="#contacto" aria-describedby="application-interaction-help" data-reveal data-product-interest="MIXKAOL">
+                        <span class="application-frame"><img src="assets/images/aplicaciones/pinturas.webp" alt="Aplicación de pintura sobre una superficie" width="480" height="320" loading="lazy"></span><span class="application-index">06</span><span class="application-content"><h3>Pinturas</h3><p>Cubrimiento y blancura con caolín calcinado.</p></span><span class="application-arrow" aria-hidden="true">↗</span>
                     </a>
                 </div>
             </div>
@@ -281,9 +314,10 @@
         <section class="experience-section" id="soporte">
             <div class="wrap experience-grid">
                 <div class="experience-visual">
-                    <div class="visual-slot experience-image-slot" role="img" aria-label="Espacio reservado para una fotografía real de pruebas de formulación o planta">
-                        <span>Fotografía de pruebas o planta</span><small>ESPACIO RESERVADO PARA IMAGEN REAL</small>
-                    </div>
+                    <figure class="experience-figure">
+                        <img class="experience-image-slot" src="assets/images/marca/ensayo-materiales-ilustracion.webp" alt="" width="1200" height="600" loading="lazy">
+                        <figcaption>Ilustración de un ensayo de materiales</figcaption>
+                    </figure>
                 </div>
                 <div class="experience-copy">
                     <p class="section-label">05 / Experiencia de planta</p>
@@ -302,10 +336,10 @@
                 <div class="contact-copy">
                     <p class="section-label">06 / Hablemos de tu mezcla</p>
                     <h2 class="section-title">Cuéntanos qué necesitas formular</h2>
-                    <p>Un asesor técnico te responde con cotización, ficha técnica y muestra.</p>
+                    <p>Un asesor técnico puede orientarte sobre cotización y ficha técnica según disponibilidad.</p>
                     <div class="contact-details">
-                        <span>Medellín, Antioquia · Despachos a todo Colombia en 2 días hábiles</span>
-                        <a href="mailto:ventas@mixproquimica.com">ventas@mixproquimica.com</a>
+                        <span>Medellín, Antioquia · Consulta disponibilidad y plazos de despacho para tu pedido.</span>
+                        <a href="mailto:mixprolaboratorio@gmail.com">mixprolaboratorio@gmail.com</a>
                         <a href="https://wa.me/573108930867" target="_blank" rel="noopener noreferrer">WhatsApp: +57 310 893 0867</a>
                         <span>Lunes a viernes 8:00 a. m. – 4:30 p. m. · Sábados 8:00 – 11:00 a. m.</span>
                         <button class="text-link share-button" type="button" data-share-page>Compartir esta página <span aria-hidden="true">↗</span></button>
@@ -343,9 +377,9 @@
     <footer class="site-footer">
         <div class="wrap footer-inner">
             <a class="footer-brand" href="#inicio" aria-label="MIXPRO inicio">
-                <img class="footer-logo" src="assets/images/mixpro-logo.png" alt="MIXPRO">
+                <img class="footer-logo" src="assets/images/mixpro-logo-blanco.png" alt="MIXPRO — Soluciones químicas y aditivos" width="464" height="147">
             </a>
-            <p>© <span data-current-year>2026</span> MIXPRO S.A.S. · NIT 901.778.553-9 · Medellín, Colombia · Solicitudes enviadas por WhatsApp únicamente bajo tu decisión.</p>
+            <p>© <span data-current-year>2026</span> MIXPRO S.A.S. · NIT 901.778.553-9 · Medellín, Colombia · <a href="mailto:mixprolaboratorio@gmail.com">mixprolaboratorio@gmail.com</a></p>
         </div>
     </footer>
 </div>

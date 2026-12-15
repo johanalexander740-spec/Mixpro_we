@@ -46,6 +46,12 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
+    document.querySelectorAll('[data-whatsapp-product]').forEach((link) => {
+        const product = link.dataset.whatsappProduct;
+        const message = `Hola estoy interesado en ${product}.`;
+        link.href = `https://wa.me/573108930867?text=${encodeURIComponent(message)}`;
+    });
+
     const quoteForm = document.querySelector('[data-whatsapp-form]');
     const quoteFeedback = document.querySelector('[data-quote-feedback]');
 
